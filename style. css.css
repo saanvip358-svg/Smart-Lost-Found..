@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f6fc;
+    margin:0;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    color:#0d47a1;
+}
+
+#student-card{
+    width:400px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565c0;
+}
